@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+node_modules/
+dist/
+# Local database (reports, users, sessions) and TLS material
+backend/data/
+*.db
+*.db-wal
+*.db-shm
+*.pem
+*.key
+*.crt
